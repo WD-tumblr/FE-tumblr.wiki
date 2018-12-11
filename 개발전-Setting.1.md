@@ -1,9 +1,13 @@
 Rough Sketch
 
 1.1 사이트 기능을 토대로  FeatureList를 뽑아내기 
+
 1.2 그 중에 우선 순위 표시하여 스케쥴링 (Major minor or 1,2,3,4)
+
 1.3 개발환경 커뮤니케이션 창구  (Slack , Github/GithubBoard, Google문서) 
+
 - [구글드라이브](https://drive.google.com/drive/folders/1BLllrfCCAa5Rikk4N87nmzIELRPWXd22?usp=sharing)
+
 1.4 Convention & 환경 Setting
 * Main : React CRA 2.0 (WEBPACK/BABEL/SPA)
 * 상태관리라이브러리 : Redux / Mobx || ContextAPI 
