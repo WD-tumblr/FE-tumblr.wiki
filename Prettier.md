@@ -9,7 +9,7 @@
 
 ### vsCode Setting 
 
-VsCode 설정파일에서 
+VsCode 설정파일에서 <br>
 <img width="311" alt="2018-12-12 9 04 47" src="https://user-images.githubusercontent.com/25189066/49872130-7ef0f600-fe5b-11e8-88db-faee12f0ca09.png">
 
 prettier.requireConfig": true로 해놓는다면 
