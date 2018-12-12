@@ -114,7 +114,26 @@ const App = () => (
 );
 
 ```
+React 개발 도구로 살펴보면 
 
+Routes에는 Props에는 
+* components 
+* computedMatch
+* location
+* path
+State
+match object : {
+isExact (boolean)
+params 
+path 
+url 
+}
+* Context = router ->{history, route}
+
+개발자도구로 한 번 살펴보시면 ReactRouter를 이해하기 더 용이하실 겁니다 👍 
+
+<img width="605" alt="2018-12-13 1 20 00" src="https://user-images.githubusercontent.com/25189066/49883101-50801480-fe75-11e8-878b-78296f45cd72.png">
+<img width="215" alt="2018-12-13 1 20 10" src="https://user-images.githubusercontent.com/25189066/49883097-4e1dba80-fe75-11e8-97ab-ca380819f835.png">
 
 
 
