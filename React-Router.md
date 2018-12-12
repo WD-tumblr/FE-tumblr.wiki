@@ -84,6 +84,37 @@ const Links = () => (
 `npm install --save react-router-dom`
 
 
+### 기본 사용 
+
+RootElment인 App에 BrowserRouter를 씌워서 SPA 예제를 만들어 보았습니다 👍 
+
+```js
+import { BrowserRouter as Router, Route, Switch, NavLink } from 'react-router-dom';
+//BrowserRouter as Router   BrowserRouter를 Router로 Naming 
+const Links = () => (
+ 
+  <nav className="links">
+    <NavLink to="/">DashBoard</NavLink>
+    <NavLink to="/explore">Explore</NavLink>
+    <NavLink to="/InBox">InBox</NavLink>
+  </nav>
+);
+
+const App = () => (
+  <Router>
+    <div>
+      <Links />
+      <Switch>
+        <Route exact path="/" component={DashBoard} />
+        <Route path="/explore" component={Explore} />
+        <Route path="/inBox" component={InBox} />
+      </Switch>
+    </div>
+  </Router>
+);
+
+```
+
 
 
 
