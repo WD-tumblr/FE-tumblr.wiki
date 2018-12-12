@@ -12,7 +12,7 @@ React Router SPA Sing Page Application핵심 라이브러리 중 하나인 React
 2. route matching Components 
 3. navigation components 
 
-####  1. Router Components (<BrowserRouter> and <HashRouter>)
+####  1. Router Components `<BrowserRouter> and <HashRouter>`
 
 BroswerRouter: server that will handle dynamic requests 
 HashRouter: used for static websites 
