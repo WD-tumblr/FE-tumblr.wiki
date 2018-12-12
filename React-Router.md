@@ -27,10 +27,12 @@ Both of these will create a specialized history object for you.
 1. Route 
 path에 match되면 render하는 컴포넌트이다 👍 
 ```js
-<Route exact path="/"' component={Home}/> // renders <Home/>
-<Route strict path="/contact/" component={Contact}/> // renders null
+
+<Route exact path="/" component={Home}/>  // renders <Home/>
+<Route strict path="/contact/" component={Contact}/>  // renders null
 <Route  path="/about" render={()=><div>About</div>}/>
-<Route component={Always}/> // renders <Always/>
+<Route component={Always}/>  // renders <Always/>
+
 
 ```
 
