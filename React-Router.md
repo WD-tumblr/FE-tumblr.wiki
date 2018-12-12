@@ -19,8 +19,8 @@ HashRouter: used for static websites
 
 Both of these will create a specialized history object for you.
 
-그래서 대부분 BrowserRouter를 사용한다 정적인 페이지 말고는 👍 
-둘다 Histroy Object를 가지고 있어서 이를 기반으로 뒤로 앞으로 Rerendering도와준다 👍 
+대부분 BrowserRouter를 사용한다 정적인 페이지 말고는 👍 
+둘다 Histroy Object를 가지고 있고 이를 기반으로 뒤로 앞으로 Rerendering도와준다 👍 
 
 #### 2. route matching Components 
 
