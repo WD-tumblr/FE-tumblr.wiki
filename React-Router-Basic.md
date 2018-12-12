@@ -8,10 +8,12 @@ React Router SPA Sing Page Application핵심 라이브러리 중 하나인 React
 ## 개념공부 
 
 3가지 타입의  Components가 있다. 
-1. router Components 
-2. route matching Components 
-3. navigation components 
+<br>
+### 1. router Components 
+### 2. route matching Components 
+### 3. navigation components 
 
+<br>
 ####  1. Router Components `<BrowserRouter> and <HashRouter>`
 
 BroswerRouter: server that will handle dynamic requests 
@@ -22,7 +24,11 @@ Both of these will create a specialized history object for you.
 대부분 BrowserRouter를 사용한다 정적인 페이지 말고는 👍 
 둘다 Histroy Object를 가지고 있고 이를 기반으로 뒤로 앞으로 Rerendering도와준다 👍 
 
+<br>
+
 #### 2. route matching Components 
+
+<br>
 
 1. Route 
 path에 match되면 render하는 컴포넌트이다 👍 
@@ -44,6 +50,8 @@ exact path  '/' 이거랑 정확히 일치할 때  exact를 안 하고 /about를
 strict path /about/ 뒤에 /것 까지 체크해서 엄격 검사 👍 
 
 render로 jsx template를 render 해줄 수도 있다 😀
+<br>
+
 
 2. Switch 
 말 그대로 가지고 있는 RouteGroup을 Switching해주는 Component이다 👍 
@@ -58,7 +66,6 @@ render로 jsx template를 render 해줄 수도 있다 😀
 </Switch>
 
 ```
-
 
 
 #### 3. Navigation Components 
