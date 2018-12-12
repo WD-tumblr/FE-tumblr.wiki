@@ -9,7 +9,7 @@
 
 ### vsCode Setting 
 
-![vsCodeSetting](https://www.notion.so/dali0310/Tumblr-aed0406a4846401fa29898ee9cc305ba#043efa13ec4f4cdaa4da56828794fafd)
+![vsCodeSetting](<img width="311" alt="2018-12-12 9 04 47" src="https://user-images.githubusercontent.com/25189066/49872130-7ef0f600-fe5b-11e8-88db-faee12f0ca09.png">)
 
 prettier.requireConfig": true로 해놓는다면 
 Prettierrc를 프로젝트마다 읽어서 그 설정으로 진행이 되기 때문에 이 설정이 Customizing하기 좋지 않나 싶다 👍 
