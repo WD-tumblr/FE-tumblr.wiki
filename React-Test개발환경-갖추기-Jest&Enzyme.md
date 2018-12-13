@@ -1,8 +1,8 @@
 ## 1. Jest & Enzyme 
 
-1.1 Jest acts as a test runner, assertion library, and mocking library.
-snapshot Test도 제공 말 그대로 snapshot찍어서 이전 snapshot이랑 비교하는 테스트 
-1.2 Enzyme rendering a component (or multiple components), finding elements, and interacting with elements.
+1.1 Jest acts as a test runner, assertion library, and mocking library.<br>
+snapshot Test도 제공 말 그대로 snapshot찍어서 이전 snapshot이랑 비교하는 테스트 <br>
+1.2 Enzyme rendering a component (or multiple components), finding elements, and interacting with elements.<br>
 
 Enzyme은 따로 설치해야 한다. 
 
@@ -10,26 +10,27 @@ Enzyme은 따로 설치해야 한다.
 * [enzyme](https://airbnb.io/enzyme/docs/api/)
 
 ### 특징 
-둘다 리액트 앱에 특화되어 있음 Jest는 Js도 되지만 Enzyme은 React만 됨 
-Jest로 Components Test하려면 Snapshot 
-Enzyme 은 React 용 테스트를 도와주는 부가적인 애여서 다른 Jest같은 Test Runner랑 결합하여야 합니다 Ex) Mocha, chai...
+둘다 리액트 앱에 특화되어 있음 Jest는 Js도 되지만 Enzyme은 React만 됨 <br>
+Jest로 Components Test하려면 Snapshot <br>
+Enzyme 은 React 용 테스트를 도와주는 부가적인 애여서 다른 Jest같은 Test Runner랑 결합하여야 합니다 Ex) Mocha, chai...<br>
 
 
 ### Setup 
 
 `npm install --save-dev enzyme enzyme-adapter-react-16 enzyme-to-json`
 
-package.json에 추가된다.
+package.json에 추가된다.<br>
+```
 "jest": {
   "snapshotSerializers": ["enzyme-to-json/serializer"]
 }
+```
+고로 여기서 expect(toJson(rawRenderedComponent)).toMatchSnapshot();<br>
+toJSON없이 .toMatchSnapshot()을 바로 써줄 수 있다 <br>
 
-고로 여기서 expect(toJson(rawRenderedComponent)).toMatchSnapshot();
-toJSON없이 .toMatchSnapshot()을 바로 써줄 수 있다 
-
-기본 Sanpshot 비교보다 좋고 snapshotSerializers를 사용해서 최소화 하고 코드 중복을 막을 수 있다. 
-serializer가 없다면 enzyme-to-json의 Json메소드를 사용하여 개별적으로 Jest snapshot matcher에 전달해야 한다
-src/setupTest.js 파일을 이렇게 만들어 준다. 
+기본 Sanpshot 비교보다 좋고 snapshotSerializers를 사용해서 최소화 하고 코드 중복을 막을 수 있다. <br>
+serializer가 없다면 enzyme-to-json의 Json메소드를 사용하여 개별적으로 Jest snapshot matcher에 전달해야 한다<br>
+src/setupTest.js 파일을 이렇게 만들어 준다. <br>
 ```js
 import { configure } from 'enzyme';
 import Adapter from 'enzyme-adapter-react-16';
@@ -39,8 +40,8 @@ configure({ adapter: new Adapter() });
 
 
 ```
-Cra는 pakcage.json에 setup파일 명시하지 않아도 알아서 찾아준다 
-"setupFiles": ["./src/setupTests.js"],
+Cra는 pakcage.json에 setup파일 명시하지 않아도 알아서 찾아준다 <br>
+"setupFiles": ["./src/setupTests.js"],<br>
 
 ### test파일
 이런 파일들을 찾는다 👍 
