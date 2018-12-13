@@ -79,5 +79,5 @@ import { mount, shallow, render } from ‘enzyme';
 3. mount보다는 더 비용이 덜드나 기능이 적다.
 
 ### Reference 
-*[미디엄글](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
+* [미디엄글](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
 * [미디엄글2](https://codeburst.io/testing-react-events-with-jest-and-enzyme-ii-46fbe4b8b589)
