@@ -11,6 +11,9 @@
 7. 서버: Node
 8. 라우팅: React/Router
 
+### 코딩 컨벤션
+- Airbnb 리액트 스타일 가이드를 따랐습니다 https://github.com/airbnb/javascript/tree/master/react
+
 ### 개발 문서
 #### [Backlog](https://docs.google.com/spreadsheets/d/1YXrPJlSz7JL9BFBcoZlFSgFrD3q5qbwGJsUkhtK4NTw/edit)
 #### [개발환경 회의록 12.12](https://docs.google.com/document/d/1GOWr8RpcgQBiHvtyozAd1qWQXSrOvPNUdEX8WCiUIJ4/edit)
