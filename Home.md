@@ -12,7 +12,7 @@
 8. 라우팅: React/Router
 
 ### 코딩 컨벤션
-- Airbnb 리액트 스타일 가이드를 따랐습니다 https://github.com/airbnb/javascript/tree/master/react
+- [Airbnb 리액트 스타일 가이드](https://github.com/airbnb/javascript/tree/master/react)를 따랐습니다 
 
 ### 개발 문서
 #### [Backlog](https://docs.google.com/spreadsheets/d/1YXrPJlSz7JL9BFBcoZlFSgFrD3q5qbwGJsUkhtK4NTw/edit)
