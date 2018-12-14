@@ -10,3 +10,7 @@
 6. ESLint/Prettier/Lint-staged/ git-hook
 7. 서버: Node
 8. 라우팅: React/Router
+
+### 개발 문서
+#### [Backlog](https://docs.google.com/spreadsheets/d/1YXrPJlSz7JL9BFBcoZlFSgFrD3q5qbwGJsUkhtK4NTw/edit)
+#### [개발환경 회의록 12.12](https://docs.google.com/document/d/1GOWr8RpcgQBiHvtyozAd1qWQXSrOvPNUdEX8WCiUIJ4/edit)
