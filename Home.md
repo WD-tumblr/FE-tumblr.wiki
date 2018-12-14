@@ -1,2 +1,12 @@
 ## 리액트 Tumblr 페이지
 리액트를 사용하여 Tumblr 포스팅 페이지를 제작하는 프로젝트입니다
+
+### 개발 환경
+1. React CRA 2.0 (WEBPACK/BABEL/SPA)
+2. 상태관리: Redux
+3. 스타일라이브러리: Scss
+4. Ajax통신: Axios
+5. Jest
+6. ESLint/Prettier/Lint-staged/ git-hook
+7. 서버: Node
+8. 라우팅: React/Router
