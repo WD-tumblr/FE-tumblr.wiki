@@ -1,1 +1,1 @@
-Welcome to the FE-tumblr wiki!
+## 리액트를 사용하여 Tumblr 포스팅 페이지를 제작하는 프로젝트입니다
