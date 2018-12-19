@@ -17,7 +17,7 @@
 ### 개발 문서
 #### [Backlog](https://docs.google.com/spreadsheets/d/1YXrPJlSz7JL9BFBcoZlFSgFrD3q5qbwGJsUkhtK4NTw/edit)
 #### [개발환경 회의록 12.12](https://docs.google.com/document/d/1GOWr8RpcgQBiHvtyozAd1qWQXSrOvPNUdEX8WCiUIJ4/edit)
-#### [Daily_Scrum](https://docs.google.com/spreadsheets/d/1PgdcMV9q_eTa-w4yh9mjGIJi-bs10fs-aDG9hupXUl0/edit#gid=0) DailyScrum 11:00 공유하고 기록 👍
+#### [Daily_Scrum](https://docs.google.com/spreadsheets/d/1PgdcMV9q_eTa-w4yh9mjGIJi-bs10fs-aDG9hupXUl0/edit#gid=0) 매일 11:00 공유하고 기록 👍
  
 
 
