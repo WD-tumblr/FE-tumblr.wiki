@@ -25,4 +25,6 @@
 1. gitFlow를 따르고  dev를 기본개발 브랜치로 놓고 feature/modal
 - [commit_prefix](http://karma-runner.github.io/3.0/dev/git-commit-msg.html)를 참고하여 진행하였습니다 
 2. Confirm 코드 리뷰 후에 merge합니다 (SPRINT1 Pair로 한 PR 제외)
+3. 밤 10시전까지 오늘 작업한 feature를 PR, 리뷰어는 필요한 리뷰가 있으면 리뷰를 달아주고 다음날 아침에 수정 후 Merge
+(별다른 리뷰 사항이 없으면 바로 리뷰어가 Merge)
 
